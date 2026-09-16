@@ -18,10 +18,10 @@ Current Position
   - Assistant Professor, University of Waterloo, 2020 - 2026  
   - Affiliated Member, Waterloo Data and Artificial Intelligence Institute  
   - Affiliated Member, Waterloo Institute for Complexity and Innovation
-* Research Associate, Institute for New Economic Thinking at the Oxford Martin School, University of Oxford, 2020 - Present
 
 Previous Academic Position
 ------
+* Research Associate, Institute for New Economic Thinking at the Oxford Martin School, University of Oxford, 2020 - 2026
 * Postdoctoral Research Fellow, Institute for New Economic Thinking at the Oxford Martin School, University of Oxford,  2018 - 2020
 
 Education
