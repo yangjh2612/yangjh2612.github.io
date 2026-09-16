@@ -55,7 +55,7 @@ Working papers
 
 2. Lida Ghasemi\*, Jangho Yang, and Stan Dimitrov, ``Green Innovation by Fossil Fuel Companies,’’ R&R at Sustainability Accounting, Management and Policy Journal.
 
-3. Sujung Jee, Jangho Yang, Torsten Heinrich, and Kejia Zhu, ``Gendered Effects of Remote Work on Knowledge Workers: Evidence from Inventors,’’ Under Review.
+3. Sujung Jee, Jangho Yang, Torsten Heinrich, and Kejia Zhu, ``Gendered Effects of Remote Work on Knowledge Workers: Evidence from Inventors,’’ R&R at Research Policy.
 
 \* indicates a paper coauthored with a student.
 
