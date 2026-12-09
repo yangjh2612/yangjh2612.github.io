@@ -12,7 +12,7 @@ The following is the list of published journal articles, book chapters, and work
 Journal Articles
 ------
 
-1.  **Yang, J.** and Schoder, C., [Impact of Temperature Variability on Firm Growth](https://documents1.worldbank.org/curated/en/099308001082514907/pdf/IDU1166268411c19a149b21aeca1bb94880795e3.pdf), Environmental and Resource Economics, forthcoming.
+1.  **Yang, J.** and Schoder, C., Impact of Temperature Variability on Firm Growth, Environmental and Resource Economics, forthcoming.
 
 2.  Koo, B., **Yang, J.**, and Cozzarin, B., [Equal Access, Unequal Investment: Gender Differences in Workplace Training Intensity](https://doi.org/10.1111/irj.70050), Industrial Relations Journal, 2026.
 
